@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>Fly In Tunisia — Vols Panoramiques à Basse Altitude | Réservez votre vol</title>
+  <meta name="description" content="Fly In Tunisia — Vols panoramiques de 30 minutes à basse altitude au-dessus des plus beaux paysages tunisiens. Pilotes certifiés, expérience unique. Réservez maintenant !">
+  <meta name="keywords" content="vol tunisie, vol panoramique, initiation vol, mahdia, fly in tunisia, tourisme aérien">
+  <link rel="canonical" href="https://flyintunisia.tn/">
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="Fly In Tunisia — Vols Panoramiques à Basse Altitude">
+  <meta property="og:description" content="30 minutes au-dessus des plus beaux paysages tunisiens. Une expérience inoubliable.">
+  <meta property="og:image"       content="brand_assets/MAHDIA.png">
+  <meta property="og:url"         content="https://flyintunisia.tn/">
+  <meta property="og:locale"      content="fr_TN">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Fly In Tunisia — Vols Panoramiques">
+  <meta name="twitter:description" content="30 minutes au-dessus des plus beaux paysages tunisiens.">
+  <meta name="twitter:image"       content="brand_assets/MAHDIA.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    /* Variant A — hero text centered (inherited from .hero-a-content) */
+    .btn-primary { margin-left: auto; margin-right: auto; }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════ NAVIGATION ═══════════════════════════════ -->
+<nav class="nav" role="navigation" aria-label="Navigation principale">
+  <a href="#hero" class="nav-logo" aria-label="Fly In Tunisia — Accueil">
+    <img src="brand_assets/FLY IN TUNISIA LOGO1.jpeg"
+         alt="Fly In Tunisia"
+         width="auto" height="42"
+         loading="eager">
+  </a>
+
+  <ul class="nav-links" id="nav-links" role="list">
+    <li><a href="#reservation">Réserver</a></li>
+    <li><a href="#about">À propos</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#reservation" class="nav-cta">Réserver maintenant</a></li>
+  </ul>
+
+  <button class="hamburger" onclick="toggleNav()" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ═══════════════ HERO  (Variante A — plein écran) ═════════ -->
+<section class="hero-a" id="hero" aria-label="En-tête principal">
+  <!-- Background layers -->
+  <div class="hero-a-bg"      aria-hidden="true"></div>
+  <div class="hero-a-overlay" aria-hidden="true"></div>
+
+  <!-- Content -->
+  <div class="hero-a-content">
+
+    <!-- Headline + subtitle + CTA + customers (all centered) -->
+    <div class="hero-a-text">
+      <h1 class="hero-title">
+        Prenez un vol et découvrez&nbsp;<br>la beauté de la Tunisie au&nbsp;sommet
+      </h1>
+
+      <div class="hero-subtitle-wrap" role="complementary" aria-label="Accroche">
+        <div class="hero-subtitle-bg" aria-hidden="true"></div>
+        <p class="hero-subtitle">
+          Vols panoramiques à basse altitude — 30 minutes au-dessus des plus beaux paysages tunisiens.
+        </p>
+      </div>
+
+      <a href="#reservation" class="btn-primary" aria-label="Réserver un vol maintenant">
+        Réserver maintenant
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+      </a>
+
+      <!-- Customers — just below the CTA -->
+      <div class="customers-below" aria-label="Témoignages clients">
+        <p class="customers-caption">Ils ont volé avec nous ✈</p>
+        <div class="customers-row">
+          <div class="customer-card"
+               role="button" tabindex="0"
+               onclick="openLightbox(1)"
+               onkeydown="if(event.key==='Enter'||event.key===' ')openLightbox(1)"
+               aria-label="Lire le témoignage de Samy Chaffai">
+            <span class="customer-name">Samy Chaffai</span>
+            <img src="brand_assets/costumer1.png"
+                 alt="Photo de Samy Chaffai, client Fly In Tunisia"
+                 class="customer-photo"
+                 loading="lazy"
+                 width="140" height="140">
+          </div>
+
+          <div class="customer-card"
+               role="button" tabindex="0"
+               onclick="openLightbox(2)"
+               onkeydown="if(event.key==='Enter'||event.key===' ')openLightbox(2)"
+               aria-label="Lire le témoignage de Jaafer Guesmi">
+            <span class="customer-name">Jaafer Guesmi</span>
+            <img src="brand_assets/costumer2.png"
+                 alt="Photo de Jaafer Guesmi, client Fly In Tunisia"
+                 class="customer-photo"
+                 loading="lazy"
+                 width="140" height="140">
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /.hero-a-content -->
+
+  <!-- Scroll hint -->
+  <div class="scroll-indicator" aria-hidden="true">
+    <span></span>
+    <div class="scroll-dot"></div>
+  </div>
+</section>
+
+<!-- ═══════════════ RÉSERVATION ══════════════════════════════ -->
+<section id="reservation" aria-labelledby="resa-title">
+  <div class="section-header" style="max-width:1100px;margin:0 auto 52px;">
+    <span class="section-label">Calendrier</span>
+    <h2 class="section-title" id="resa-title">Choisissez votre créneau</h2>
+    <p class="section-subtitle">
+      Sélectionnez une date disponible, puis votre horaire. Le récapitulatif s'affiche en temps réel.
+    </p>
+  </div>
+
+  <div class="reservation-wrap">
+
+    <!-- ── Calendar ── -->
+    <div class="calendar-shell">
+
+      <!-- Flight type selector -->
+      <div class="flight-type-selector" role="radiogroup" aria-label="Choisissez le type de vol">
+        <button class="flight-type-btn" data-type="bapteme"
+                onclick="selectType('bapteme')"
+                role="radio" aria-checked="false"
+                aria-label="Baptême de l'air — 30 minutes">
+          <div class="flight-type-icon" aria-hidden="true">✈️</div>
+          <div class="flight-type-name">Baptême de l'air</div>
+          <div class="flight-type-duration">30 minutes</div>
+        </button>
+        <button class="flight-type-btn" data-type="personnalise"
+                onclick="selectType('personnalise')"
+                role="radio" aria-checked="false"
+                aria-label="Vol personnalisé — 1 heure">
+          <div class="flight-type-icon" aria-hidden="true">🛩️</div>
+          <div class="flight-type-name">Vol personnalisé</div>
+          <div class="flight-type-duration">1 heure</div>
+        </button>
+      </div>
+
+      <div class="calendar-head">
+        <button class="cal-btn" id="cal-prev" onclick="prevMonth()" aria-label="Mois précédent">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path d="M15 18l-6-6 6-6"/>
+          </svg>
+        </button>
+        <span class="calendar-month-label" id="cal-month" aria-live="polite"></span>
+        <button class="cal-btn" onclick="nextMonth()" aria-label="Mois suivant">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path d="M9 18l6-6-6-6"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="cal-grid" id="cal-grid"
+           role="grid" aria-label="Calendrier — sélectionnez une date">
+      </div>
+
+      <div class="cal-legend" aria-label="Légende">
+        <div class="legend-item">
+          <div class="legend-dot available" aria-hidden="true"></div>
+          <span>Disponible</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-dot limited" aria-hidden="true"></div>
+          <span>Places limitées</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-dot unavailable" aria-hidden="true"></div>
+          <span>Complet</span>
+        </div>
+      </div>
+
+      <!-- Time slots (appear after date selection) -->
+      <div class="timeslots-panel" id="timeslots" aria-live="polite" aria-label="Créneaux horaires">
+        <p class="timeslots-header">
+          Créneaux disponibles — <strong id="timeslots-date"></strong>
+        </p>
+        <div class="slots-grid" id="slots-grid" role="list"></div>
+      </div>
+    </div><!-- /.calendar-shell -->
+
+    <!-- ── Summary ── -->
+    <aside class="summary-panel" aria-label="Récapitulatif de votre réservation">
+      <h3 class="summary-title">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <rect x="3" y="4" width="18" height="18" rx="2"/>
+          <line x1="16" y1="2" x2="16" y2="6"/>
+          <line x1="8"  y1="2" x2="8"  y2="6"/>
+          <line x1="3"  y1="10" x2="21" y2="10"/>
+        </svg>
+        Votre réservation
+      </h3>
+
+      <!-- Empty state -->
+      <div id="summary-empty" class="summary-empty">
+        <div class="summary-empty-icon" aria-hidden="true">✈️</div>
+        <p>Choisissez un type de vol, puis sélectionnez une date et un créneau.</p>
+      </div>
+
+      <!-- Details (hidden until date selected) -->
+      <div id="summary-details" style="display:none;">
+        <div class="summary-row">
+          <span class="summary-lbl">Type de vol</span>
+          <span class="summary-val" id="summary-type">—</span>
+        </div>
+        <div class="summary-row">
+          <span class="summary-lbl">Durée</span>
+          <span class="summary-val" id="summary-duration">—</span>
+        </div>
+        <div class="summary-row">
+          <span class="summary-lbl">Date</span>
+          <span class="summary-val" id="summary-date">—</span>
+        </div>
+        <div class="summary-row">
+          <span class="summary-lbl">Horaire</span>
+          <span class="summary-val" id="summary-slot">—</span>
+        </div>
+      </div>
+
+      <button class="btn-confirm" id="btn-confirm"
+              onclick="showPhoneModal()"
+              aria-label="Confirmer et appeler pour finaliser">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07
+                   A19.5 19.5 0 014.29 6.11a2 2 0 011.94-2.18h3a2 2 0 012 1.72
+                   c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L10.09 11
+                   a16 16 0 006.29 6.29l.87-.87a2 2 0 012.11-.45
+                   c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+        </svg>
+        Confirmer la réservation
+      </button>
+    </aside>
+
+  </div><!-- /.reservation-wrap -->
+</section>
+
+<!-- ═══════════════ À PROPOS ══════════════════════════════════ -->
+<section id="about" aria-labelledby="about-title">
+  <div class="about-grid">
+
+    <div class="about-img-wrap reveal">
+      <img src="brand_assets/MAHDIA.png"
+           alt="Vue aérienne des côtes tunisiennes depuis un avion Fly In Tunisia"
+           loading="lazy" width="550" height="500">
+      <div class="about-img-badge" aria-hidden="true">
+        <div class="about-img-badge-num">500+</div>
+        <div class="about-img-badge-lbl">vols réalisés</div>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <span class="section-label">À propos</span>
+      <h2 class="section-title" id="about-title">
+        Une aventure aérienne unique en Tunisie
+      </h2>
+      <p style="color:#4b5563;font-size:.95rem;line-height:1.8;margin-bottom:24px;">
+        Fly In Tunisia vous offre une expérience de vol panoramique à basse altitude au-dessus
+        des plus beaux paysages tunisiens. Nos vols d'initiation de 30 minutes sont pensés pour
+        les touristes comme pour les locaux, dans un cadre alliant sécurité et émerveillement.
+      </p>
+
+      <div class="features-list">
+        <div class="feature-item">
+          <div class="feature-icon" aria-hidden="true">✈️</div>
+          <span class="feature-text">Pilotes certifiés — plus de 500 heures de vol chacun</span>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon" aria-hidden="true">🛡️</div>
+          <span class="feature-text">Appareils révisés et homologués, sécurité maximale</span>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon" aria-hidden="true">🌤️</div>
+          <span class="feature-text">Vol annulé et remboursé intégralement en cas de mauvaise météo</span>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon" aria-hidden="true">👥</div>
+          <span class="feature-text">Accessible dès 15 ans — poids maximum 100 kg</span>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon" aria-hidden="true">📸</div>
+          <span class="feature-text">Photos et vidéos autorisées — souvenirs garantis</span>
+        </div>
+      </div>
+
+      <div class="stats-grid" style="margin-top:36px;">
+        <div class="stat-card reveal">
+          <div class="stat-num">500+</div>
+          <div class="stat-lbl">Vols effectués</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="stat-num">98%</div>
+          <div class="stat-lbl">Clients satisfaits</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="stat-num">30 min</div>
+          <div class="stat-lbl">D'expérience inoubliable</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="stat-num">100%</div>
+          <div class="stat-lbl">Sécurité certifiée</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════ FAQ ════════════════════════════════════════ -->
+<section id="faq" aria-labelledby="faq-title">
+  <div class="section-header center">
+    <span class="section-label">Questions fréquentes</span>
+    <h2 class="section-title" id="faq-title">Tout ce que vous devez savoir</h2>
+    <p class="section-subtitle">Vous avez des questions avant de réserver ? Nous avons les réponses.</p>
+  </div>
+
+  <div class="faq-list" aria-label="Foire aux questions">
+
+    <div class="faq-item reveal">
+      <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
+        Que se passe-t-il en cas de mauvaise météo ?
+        <div class="faq-icon" aria-hidden="true">+</div>
+      </button>
+      <div class="faq-answer" role="region">
+        <p class="faq-answer-inner">
+          La sécurité est notre priorité absolue. En cas de conditions météorologiques défavorables
+          (vent fort, pluie, visibilité réduite), nous annulons le vol et vous proposons soit un report
+          à une date de votre choix, soit un remboursement intégral sous 48 heures. Vous serez prévenu
+          au minimum 2 heures avant votre créneau.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
+        Quelle est la politique d'annulation et de remboursement ?
+        <div class="faq-icon" aria-hidden="true">+</div>
+      </button>
+      <div class="faq-answer" role="region">
+        <p class="faq-answer-inner">
+          Vous pouvez annuler gratuitement jusqu'à 24 heures avant votre vol. Au-delà de ce délai,
+          le vol n'est pas remboursable mais peut être reporté. Toute annulation liée aux conditions
+          météo de notre part donne droit à un remboursement complet ou à un nouveau créneau sans frais.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
+        Y a-t-il des restrictions d'âge ou de poids ?
+        <div class="faq-icon" aria-hidden="true">+</div>
+      </button>
+      <div class="faq-answer" role="region">
+        <p class="faq-answer-inner">
+          L'expérience est accessible à partir de 15 ans. Les mineurs doivent être accompagnés d'un
+          parent ou tuteur légal. Le poids maximum par passager est de 100 kg pour des raisons
+          aéronautiques de sécurité. Aucune condition physique particulière n'est exigée.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
+        Que se passe-t-il en cas de retard de vol ?
+        <div class="faq-icon" aria-hidden="true">+</div>
+      </button>
+      <div class="faq-answer" role="region">
+        <p class="faq-answer-inner">
+          En cas de retard de notre part supérieur à 30 minutes, nous vous notifions immédiatement
+          et vous proposons le choix entre maintenir le vol, reporter à un autre créneau ou être
+          remboursé. Votre temps est précieux — nous faisons tout pour le respecter.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
+        Que faut-il apporter le jour du vol ?
+        <div class="faq-icon" aria-hidden="true">+</div>
+      </button>
+      <div class="faq-answer" role="region">
+        <p class="faq-answer-inner">
+          Apportez une pièce d'identité valide, des vêtements confortables adaptés à la saison
+          et des lunettes de soleil. Arrivez 15 minutes avant votre créneau. Un briefing de sécurité
+          complet vous sera dispensé avant le décollage. Évitez les parfums forts et les bagages
+          encombrants.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
+        Peut-on prendre des photos et vidéos pendant le vol ?
+        <div class="faq-icon" aria-hidden="true">+</div>
+      </button>
+      <div class="faq-answer" role="region">
+        <p class="faq-answer-inner">
+          Oui, vous êtes encouragés à immortaliser votre vol ! Assurez-vous simplement que vos
+          appareils sont bien sécurisés. Nous proposons également un service de photos professionnelles
+          sur demande, pour un souvenir encore plus mémorable.
+        </p>
+      </div>
+    </div>
+
+  </div><!-- /.faq-list -->
+</section>
+
+<!-- ═══════════════ CONTACT ═══════════════════════════════════ -->
+<section id="contact" aria-labelledby="contact-title">
+  <div class="contact-grid">
+
+    <!-- Left: info + socials -->
+    <div>
+      <span class="section-label" style="color:rgba(30,167,255,.85);">Contact</span>
+      <h2 class="section-title" id="contact-title" style="color:#fff;">
+        Parlons de votre vol
+      </h2>
+      <p style="color:var(--gray);margin-bottom:40px;font-size:.95rem;line-height:1.75;">
+        Une question, un groupe, une occasion spéciale ? Notre équipe est à votre écoute
+        du lundi au samedi.
+      </p>
+
+      <div class="contact-info-list">
+        <div class="contact-item reveal">
+          <div class="contact-icon" aria-hidden="true">📞</div>
+          <div>
+            <div class="contact-lbl">Téléphone</div>
+            <div class="contact-val">
+              <a href="tel:+21655277595" aria-label="Appeler le +216 55 277 595">+216 55 277 595</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-item reveal">
+          <div class="contact-icon" aria-hidden="true">✉️</div>
+          <div>
+            <div class="contact-lbl">E-mail</div>
+            <div class="contact-val">
+              <a href="mailto:contact@flyintunisia.tn">contact@flyintunisia.tn</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-item reveal">
+          <div class="contact-icon" aria-hidden="true">📍</div>
+          <div>
+            <div class="contact-lbl">Adresse</div>
+            <div class="contact-val" style="color:var(--white);">FlyIng Tunisia Bekalta, Tunisia</div>
+          </div>
+        </div>
+
+        <div class="contact-item reveal">
+          <div class="contact-icon" aria-hidden="true">🕐</div>
+          <div>
+            <div class="contact-lbl">Horaires</div>
+            <div class="contact-val" style="color:var(--white);">Lundi – Samedi : 08h00 – 18h00</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:36px;">
+        <p style="font-size:.72rem;color:var(--gray);text-transform:uppercase;letter-spacing:.1em;font-weight:700;margin-bottom:14px;">
+          Suivez-nous
+        </p>
+        <div class="social-row">
+          <a href="https://www.instagram.com/flyintunisia?igsh=MWR6bGZkeWdybmY5MA==" class="social-btn" aria-label="Instagram Fly In Tunisia" target="_blank" rel="noopener noreferrer">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r=".5" fill="currentColor"/>
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/share/18SG7CjwGE/?mibextid=wwXIfr" class="social-btn" aria-label="Facebook Fly In Tunisia" target="_blank" rel="noopener noreferrer">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: contact form -->
+    <div>
+      <form class="contact-form" onsubmit="submitContact(event)" novalidate
+            aria-label="Formulaire de contact Fly In Tunisia">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="c-name">Prénom &amp; Nom *</label>
+            <input type="text" id="c-name" name="name"
+                   placeholder="Votre nom complet"
+                   required autocomplete="name" aria-required="true">
+          </div>
+          <div class="form-group">
+            <label for="c-phone">Téléphone</label>
+            <input type="tel" id="c-phone" name="phone"
+                   placeholder="+216 XX XXX XXX"
+                   autocomplete="tel">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="c-email">Adresse e-mail *</label>
+          <input type="email" id="c-email" name="email"
+                 placeholder="votre@email.com"
+                 required autocomplete="email" aria-required="true">
+        </div>
+        <div class="form-group">
+          <label for="c-subject">Sujet</label>
+          <input type="text" id="c-subject" name="subject"
+                 placeholder="Objet de votre message">
+        </div>
+        <div class="form-group">
+          <label for="c-msg">Message *</label>
+          <textarea id="c-msg" name="message" rows="4"
+                    placeholder="Comment pouvons-nous vous aider ?"
+                    required aria-required="true"></textarea>
+        </div>
+        <button type="submit" class="btn-primary"
+                style="width:100%;justify-content:center;margin-top:4px;">
+          Envoyer le message
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <line x1="22" y1="2" x2="11" y2="13"/>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+
+  </div><!-- /.contact-grid -->
+</section>
+
+<!-- ═══════════════ FOOTER ════════════════════════════════════ -->
+<footer role="contentinfo">
+  <div class="footer-wrap">
+    <div class="footer-top">
+      <div class="footer-logo">
+        <img src="brand_assets/FLY IN TUNISIA LOGO1.jpeg"
+             alt="Fly In Tunisia" loading="lazy" height="38">
+        <p class="footer-desc">
+          Vivez la Tunisie autrement — 30 minutes au sommet des paysages
+          les plus époustouflants du pays.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="footer-col-title">Navigation</h3>
+        <ul class="footer-links" role="list">
+          <li><a href="#hero">Accueil</a></li>
+          <li><a href="#reservation">Réserver</a></li>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-col-title">Services</h3>
+        <ul class="footer-links" role="list">
+          <li><a href="#">Vol initiation</a></li>
+          <li><a href="#">Vol en groupe</a></li>
+          <li><a href="#">Événements</a></li>
+          <li><a href="#">Tarifs</a></li>
+          <li><a href="#">Sécurité</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-col-title">Légal</h3>
+        <ul class="footer-links" role="list">
+          <li><a href="#">Mentions légales</a></li>
+          <li><a href="#">Politique de confidentialité</a></li>
+          <li><a href="#">Conditions générales</a></li>
+          <li><a href="#">Politique des cookies</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Fly In Tunisia. Tous droits réservés.</p>
+      <div class="footer-legal">
+        <a href="#">Mentions légales</a>
+        <a href="#">Confidentialité</a>
+        <a href="#">CGV</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════ LIGHTBOX ══════════════════════════════════ -->
+<div id="lightbox" class="lightbox"
+     role="dialog" aria-modal="true" aria-labelledby="lb-name">
+  <button class="lightbox-close" onclick="closeLightbox()" aria-label="Fermer le témoignage">✕</button>
+  <div class="lightbox-card">
+    <img id="lb-img" src="" alt="" class="lightbox-img">
+    <div class="lightbox-body">
+      <div class="lightbox-stars" id="lb-stars" aria-label="Note 5 étoiles"></div>
+      <h3 class="lightbox-name" id="lb-name"></h3>
+      <p class="lightbox-quote" id="lb-quote"></p>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════ PHONE MODAL ═══════════════════════════════ -->
+<div id="phone-modal" class="phone-modal"
+     role="dialog" aria-modal="true" aria-labelledby="phone-title">
+  <div class="phone-card">
+    <div class="phone-icon" aria-hidden="true">📞</div>
+    <h3 class="phone-title" id="phone-title">Réservation confirmée !</h3>
+    <p class="phone-modal-sub">Appelez-nous dès maintenant pour finaliser votre réservation.</p>
+    <a href="tel:+21655277595" class="phone-number" aria-label="Appeler le +216 55 277 595">
+      +216 55 277 595
+    </a>
+    <p class="phone-hours">Lundi – Samedi · 08h00 – 18h00</p>
+    <button class="phone-close-btn" onclick="closePhoneModal()">Fermer</button>
+  </div>
+</div>
+
+
+<script src="main.js"></script>
+</body>
+</html>
